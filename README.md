@@ -4,6 +4,8 @@
 
 I build reproducible **Earth Observation pipelines**, **hydrological & subsidence analytics**, and **WebGIS decision-support tools** using Python, Google Earth Engine, InSAR/SAR workflows, and modern geospatial stacks.
 
+I welcome collaborations with researchers, geospatial developers, and water and environmental practitioners. See the project repositories for methods, data provenance, and limitations; the dashboards are research and screening tools, not substitutes for field validation.
+
 ---
 
 ### Core Focus
@@ -15,6 +17,7 @@ I build reproducible **Earth Observation pipelines**, **hydrological & subsidenc
 
 ### Featured Projects
 
+- **Start here:** [Urmia-Lake-Observatory](https://github.com/fazeli1977-dot/Urmia-Lake-Observatory) for lake monitoring and [Tehran-Subsidence-Observatory](https://github.com/fazeli1977-dot/Tehran-Subsidence-Observatory) for deformation screening. Both welcome contributions and scientific feedback.
 - **[Urmia-Lake-Observatory](https://github.com/fazeli1977-dot/Urmia-Lake-Observatory)** ([Live Platform](https://urmia-lake-observatory.pages.dev/) · [Zenodo DOI](https://doi.org/10.5281/zenodo.24554247)) — Bilingual lake hydrology, climate, and ecological monitoring platform with explicit separation between observed satellite data and modeled/simulated outputs.
 - **[Tehran-Subsidence-Observatory](https://github.com/fazeli1977-dot/Tehran-Subsidence-Observatory)** ([Live Platform](https://cd1fb290.tehran-subsidence-observatory.pages.dev/)) — End-to-end Sentinel-1 InSAR (SBAS) processing and bilingual WebGIS platform for ground deformation analysis across Tehran Province.
 - **[SAR-MotionLens](https://github.com/fazeli1977-dot/SAR-MotionLens)** ([Live App](https://sar-motionlens.streamlit.app/)) — SAR/InSAR motion analysis toolkit for surface displacement screening.
