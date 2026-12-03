@@ -25,6 +25,13 @@ I welcome collaborations with researchers, geospatial developers, and water and 
  Bilingual scientific habitat, telemetry, genomics, and anti-poaching WebGIS observatory (`0.2
 °
 ` IUCN geo-privacy grid, 9 live APIs, 0% mock data) for the Critically Endangered Asiatic cheetah.
+- **[YuzBaan](https://github.com/fazeli1977-dot/yuzbaan)** ([Live Observatory](https://yuzbaan.pages.dev/?lang=en) 
+·
+ [Release v1.0.0](https://github.com/fazeli1977-dot/yuzbaan/releases/tag/v1.0.0)) 
+—
+ Bilingual scientific habitat, telemetry, genomics, and anti-poaching WebGIS observatory (`0.2
+°
+` IUCN geo-privacy grid, 9 live APIs, 0% mock data) for the Critically Endangered Asiatic cheetah.
 - **[Urmia-Lake-Observatory](https://github.com/fazeli1977-dot/Urmia-Lake-Observatory)** ([Live Platform](https://urmia-lake-observatory.pages.dev/) · [Zenodo DOI](https://doi.org/10.5281/zenodo.24554247)) — Bilingual lake hydrology, climate, and ecological monitoring platform with explicit separation between observed satellite data and modeled/simulated outputs.
 - **[Tehran-Subsidence-Observatory](https://github.com/fazeli1977-dot/Tehran-Subsidence-Observatory)** ([Live Platform](https://cd1fb290.tehran-subsidence-observatory.pages.dev/)) — End-to-end Sentinel-1 InSAR (SBAS) processing and bilingual WebGIS platform for ground deformation analysis across Tehran Province.
 - **[SAR-MotionLens](https://github.com/fazeli1977-dot/SAR-MotionLens)** ([Live App](https://sar-motionlens.streamlit.app/)) — SAR/InSAR motion analysis toolkit for surface displacement screening.
